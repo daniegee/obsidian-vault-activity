@@ -40,6 +40,6 @@
 		"vitest": "^5.1.0"
 	},
 	"dependencies": {
-		"obsidian": "^1.14.4"
+		"obsidian": "^1.16.0"
 	}
 }
